@@ -106,7 +106,7 @@ function setupTaskDir(cwd: string): void {
   mkdirSync(workerDir, { recursive: true });
 }
 
-describe('spawnWorkerForTask – prompt mode (Gemini & Codex)', () => {
+describe('spawnWorkerForTask – prompt mode (Gemini, Codex & Claude)', () => {
   let cwd: string;
 
   beforeEach(() => {

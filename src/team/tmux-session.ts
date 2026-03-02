@@ -57,6 +57,8 @@ export interface WorkerPaneConfig {
   /** @deprecated Prefer launchBinary + launchArgs for safe argv handling */
   launchCmd?: string;
   cwd: string;
+  /** Shell command to run after the main process exits (prompt-mode done.json write) */
+  postExitCmd?: string;
 }
 
 export function getDefaultShell(): string {
