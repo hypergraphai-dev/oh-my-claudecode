@@ -10,13 +10,13 @@ describe('Builtin Skills', () => {
   describe('createBuiltinSkills()', () => {
     it('should return correct number of skills (36)', () => {
       const skills = createBuiltinSkills();
-      // 36 skills: analyze, autopilot, build-fix, cancel, ccg, code-review, configure-notifications,
+      // 37 skills: analyze, autopilot, build-fix, cancel, ccg, code-review, configure-notifications,
       // configure-openclaw, deep-interview, deepinit, omc-doctor, external-context, omc-help, hud,
       // learn-about-omc, learner, mcp-setup, note, omc-setup, omc-teams, omc-plan,
       // project-session-manager, psm, ralph, ralph-init, ralplan, release, sciomc,
-      // omc-security-review, skill, tdd, team, trace, ultraqa, ultrawork, writer-memory
+      // omc-security-review, skill, tdd, team, trace, ultraqa, ultrawork, writer-memory, omc-export
       // (swarm alias removed in #1131, pipeline/ultrapilot/omc-review removed in cleanup)
-      expect(skills).toHaveLength(36);
+      expect(skills).toHaveLength(37);
     });
 
     it('should return an array of BuiltinSkill objects', () => {
@@ -102,6 +102,7 @@ describe('Builtin Skills', () => {
         'ultraqa',
         'ultrawork',
         'writer-memory',
+        'omc-export',
       ];
 
       const actualSkillNames = skills.map((s) => s.name);
@@ -146,7 +147,7 @@ describe('Builtin Skills', () => {
     it('should return canonical skill names by default', () => {
       const names = listBuiltinSkillNames();
 
-      expect(names).toHaveLength(35);
+      expect(names).toHaveLength(36);
       expect(names).toContain('autopilot');
       expect(names).toContain('cancel');
       expect(names).toContain('ccg');
